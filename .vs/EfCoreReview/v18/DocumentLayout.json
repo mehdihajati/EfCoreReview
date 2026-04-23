@@ -1,0 +1,164 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mehdi Hajati\\Desktop\\EfCoreReview\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A95E2777-EEE3-41BE-B768-506D6B451957}|DataLayer\\DataLayer.csproj|c:\\users\\mehdi hajati\\desktop\\efcorereview\\datalayer\\mapping\\userproductmap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A95E2777-EEE3-41BE-B768-506D6B451957}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\mapping\\userproductmap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A95E2777-EEE3-41BE-B768-506D6B451957}|DataLayer\\DataLayer.csproj|c:\\users\\mehdi hajati\\desktop\\efcorereview\\datalayer\\mapping\\usermap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A95E2777-EEE3-41BE-B768-506D6B451957}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\mapping\\usermap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A95E2777-EEE3-41BE-B768-506D6B451957}|DataLayer\\DataLayer.csproj|c:\\users\\mehdi hajati\\desktop\\efcorereview\\datalayer\\mapping\\productmap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A95E2777-EEE3-41BE-B768-506D6B451957}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\mapping\\productmap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A95E2777-EEE3-41BE-B768-506D6B451957}|DataLayer\\DataLayer.csproj|c:\\users\\mehdi hajati\\desktop\\efcorereview\\datalayer\\mapping\\ordermap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A95E2777-EEE3-41BE-B768-506D6B451957}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\mapping\\ordermap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A95E2777-EEE3-41BE-B768-506D6B451957}|DataLayer\\DataLayer.csproj|c:\\users\\mehdi hajati\\desktop\\efcorereview\\datalayer\\mapping\\orderitemmap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A95E2777-EEE3-41BE-B768-506D6B451957}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\mapping\\orderitemmap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A95E2777-EEE3-41BE-B768-506D6B451957}|DataLayer\\DataLayer.csproj|c:\\users\\mehdi hajati\\desktop\\efcorereview\\datalayer\\mapping\\orderaddressmap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A95E2777-EEE3-41BE-B768-506D6B451957}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\mapping\\orderaddressmap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF8210F9-AC5D-44E0-9EA1-26F2D26988E6}|DomainLayer\\DomainLayer.csproj|c:\\users\\mehdi hajati\\desktop\\efcorereview\\domainlayer\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF8210F9-AC5D-44E0-9EA1-26F2D26988E6}|DomainLayer\\DomainLayer.csproj|solutionrelative:domainlayer\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A95E2777-EEE3-41BE-B768-506D6B451957}|DataLayer\\DataLayer.csproj|c:\\users\\mehdi hajati\\desktop\\efcorereview\\datalayer\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A95E2777-EEE3-41BE-B768-506D6B451957}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserProductMap.cs",
+              "DocumentMoniker": "C:\\Users\\Mehdi Hajati\\Desktop\\EfCoreReview\\DataLayer\\Mapping\\UserProductMap.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Mapping\\UserProductMap.cs",
+              "ToolTip": "C:\\Users\\Mehdi Hajati\\Desktop\\EfCoreReview\\DataLayer\\Mapping\\UserProductMap.cs",
+              "RelativeToolTip": "DataLayer\\Mapping\\UserProductMap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T08:57:02.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserMap.cs",
+              "DocumentMoniker": "C:\\Users\\Mehdi Hajati\\Desktop\\EfCoreReview\\DataLayer\\Mapping\\UserMap.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Mapping\\UserMap.cs",
+              "ToolTip": "C:\\Users\\Mehdi Hajati\\Desktop\\EfCoreReview\\DataLayer\\Mapping\\UserMap.cs",
+              "RelativeToolTip": "DataLayer\\Mapping\\UserMap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T08:56:40.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductMap.cs",
+              "DocumentMoniker": "C:\\Users\\Mehdi Hajati\\Desktop\\EfCoreReview\\DataLayer\\Mapping\\ProductMap.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Mapping\\ProductMap.cs",
+              "ToolTip": "C:\\Users\\Mehdi Hajati\\Desktop\\EfCoreReview\\DataLayer\\Mapping\\ProductMap.cs",
+              "RelativeToolTip": "DataLayer\\Mapping\\ProductMap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T08:56:35.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderMap.cs",
+              "DocumentMoniker": "C:\\Users\\Mehdi Hajati\\Desktop\\EfCoreReview\\DataLayer\\Mapping\\OrderMap.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Mapping\\OrderMap.cs",
+              "ToolTip": "C:\\Users\\Mehdi Hajati\\Desktop\\EfCoreReview\\DataLayer\\Mapping\\OrderMap.cs",
+              "RelativeToolTip": "DataLayer\\Mapping\\OrderMap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T08:55:47.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderItemMap.cs",
+              "DocumentMoniker": "C:\\Users\\Mehdi Hajati\\Desktop\\EfCoreReview\\DataLayer\\Mapping\\OrderItemMap.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Mapping\\OrderItemMap.cs",
+              "ToolTip": "C:\\Users\\Mehdi Hajati\\Desktop\\EfCoreReview\\DataLayer\\Mapping\\OrderItemMap.cs",
+              "RelativeToolTip": "DataLayer\\Mapping\\OrderItemMap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T08:55:43.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderAddressMap.cs",
+              "DocumentMoniker": "C:\\Users\\Mehdi Hajati\\Desktop\\EfCoreReview\\DataLayer\\Mapping\\OrderAddressMap.cs",
+              "RelativeDocumentMoniker": "DataLayer\\Mapping\\OrderAddressMap.cs",
+              "ToolTip": "C:\\Users\\Mehdi Hajati\\Desktop\\EfCoreReview\\DataLayer\\Mapping\\OrderAddressMap.cs",
+              "RelativeToolTip": "DataLayer\\Mapping\\OrderAddressMap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T08:55:39.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Mehdi Hajati\\Desktop\\EfCoreReview\\DomainLayer\\Order.cs",
+              "RelativeDocumentMoniker": "DomainLayer\\Order.cs",
+              "ToolTip": "C:\\Users\\Mehdi Hajati\\Desktop\\EfCoreReview\\DomainLayer\\Order.cs",
+              "RelativeToolTip": "DomainLayer\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T08:55:35.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Mehdi Hajati\\Desktop\\EfCoreReview\\DataLayer\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "DataLayer\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Mehdi Hajati\\Desktop\\EfCoreReview\\DataLayer\\ApplicationDbContext.cs",
+              "RelativeToolTip": "DataLayer\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T08:50:04.291Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
