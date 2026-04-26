@@ -12,8 +12,13 @@ public class OrderItemMap : IEntityTypeConfiguration<OrderItem>
         builder.HasKey(x=>x.Id);
         builder.Property(x=>x.Price).IsRequired();
         builder.Property(x=>x.Color).HasMaxLength(50).IsRequired();
+        // when order deletes order items will be deleted too!
         builder.HasOne(x=>x.Order)
                 .WithMany(x=>x.OrderItems)
-                .HasForeignKey(x=>x.OrderId);
+                .HasForeignKey(x=>x.OrderId)
+                .OnDelete(DeleteBehavior.Cascade);
+        builder.HasOne(x=>x.UserProduct)
+                .WithMany(x=>x.OrderItems)
+                .HasForeignKey(x=>x.UserProductId);
     }
 }

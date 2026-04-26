@@ -173,6 +173,24 @@ namespace DataLayer.Migrations
                         .IsUnique();
 
                     b.ToTable("Users", "TestProject");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            CreationDate = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Email = "ali.ahmadi@example.com",
+                            Family = "Ahmadi",
+                            Name = "Ali"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            CreationDate = new DateTime(2024, 1, 2, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Email = "sara.mohammadi@example.com",
+                            Family = "Mohammadi",
+                            Name = "Sara"
+                        });
                 });
 
             modelBuilder.Entity("DomainLayer.UserProduct", b =>
@@ -196,14 +214,11 @@ namespace DataLayer.Migrations
                     b.Property<int>("SellerId")
                         .HasColumnType("integer");
 
-                    b.Property<int>("UserId")
-                        .HasColumnType("integer");
-
                     b.HasKey("Id");
 
                     b.HasIndex("ProductId");
 
-                    b.HasIndex("UserId");
+                    b.HasIndex("SellerId");
 
                     b.ToTable("UserProducts", "TestProject");
                 });
@@ -259,7 +274,7 @@ namespace DataLayer.Migrations
 
                     b.HasOne("DomainLayer.User", "User")
                         .WithMany("UserProducts")
-                        .HasForeignKey("UserId")
+                        .HasForeignKey("SellerId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 

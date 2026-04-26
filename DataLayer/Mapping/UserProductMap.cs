@@ -14,5 +14,8 @@ public class UserProductMap : IEntityTypeConfiguration<UserProduct>
         builder.HasOne(x=>x.User)
                 .WithMany(x=>x.UserProducts)
                 .HasForeignKey(x=>x.SellerId);
+        builder.HasOne(x=>x.Product)
+                .WithMany(x=>x.UserProducts)
+                .HasForeignKey(x=>x.ProductId);
     }
 }

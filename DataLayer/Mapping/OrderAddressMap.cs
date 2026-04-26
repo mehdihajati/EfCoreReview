@@ -18,6 +18,7 @@ public class OrderAddressMap : IEntityTypeConfiguration<OrderAddress>
                 .WithOne(x=>x.OrderAddress)
                 .HasForeignKey<OrderAddress>(x=>x.OrderId);
         
+
         
 
     }
